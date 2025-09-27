@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* General Banner */
+.banner {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 10px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;   /* FIXED instead of absolute */
+  top: 0;
+  left: 0;
+  background: transparent; 
+  z-index: 1000; /* keep on top of everything */
+}
+
+
+.logo {
+  width: 120px;
+  cursor: pointer;
+}
+.navbar ul {
+  list-style: none;
+}
+.navbar ul li {
+  display: inline-block;
+  margin: 0 20px;
+  position: relative;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  text-transform: uppercase;
+   font-weight: bold;
+}
+.navbar ul li::after {
+  content: '';
+  height: 3px;
+  width: 0%;
+  background: #000000;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  transition: 0.5s;
+}
+.navbar ul li:hover::after {
+  width: 100%;
+}
+
+/* Home Section */
+#home {
+  background-image: url('background.jpg'); /* make sure file exists */
+  color: #fff;
+}
+#home .content {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #fff;
+}
+.content h1 {
+  font-size: 70px;
+  margin-top: 80px;
+}
+.content p {
+  margin: 20px auto;
+  font-weight: 100;
+  line-height: 25px;
+}
+/* Contact / Website Info Section */
+.contact-info {
+  height: 100vh;
+  background: #111;           /* dark background */
+  color: #fff;                /* white text */
+  padding: 60px 20px;
+  text-align: center;
+  align-items: center;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ff6600;             /* highlight color */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.contact-info p {
+  font-size: 16px;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+/* Social Media Icons */
+.icons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.icons i {
+  font-size: 24px;         /* size of icons */
+  color: #48c5d0;             /* default color */
+  background: #000000;     /* circle background */
+  padding: 12px;
+  margin: 0 10px;
+  border-radius: 50%;      /* makes them round */
+  cursor: pointer;
+  transition: 0.3s ease;   /* smooth hover effect */
+}
+
+/* Hover Effect */
+.icons i:hover {
+  background: #6fc1d7;
+  color: #000000;          /* reverse color on hover */
+  transform: scale(1.1);   /* little zoom */
+}
+
+button {
+  width: 200px;
+  padding: 15px 0;
+  text-align: center;
+  margin: 20px 10px;
+  border-radius: 25px;
+  font-weight: bold;
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+span {
+  background: #0b1313;
+  height: 100%;
+  width: 0%;
+  border-radius: 25px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  transition: 0.5s;
+}
+button:hover span {
+  width: 100%;
+}
+button:hover {
+  border: none;
+}
+/* Bedroom */
+#bedroom { background-image: url('Bedroom.jpg'); color: #fff; text-align: center; }
+/* Dining */
+#dining { background-image: url('dining.jpg'); color: #fff; text-align: center; }
+/* Kitchen */
+#kitchen { background-image: url('kitchen.jpg'); color: #fff; text-align: center; }
+/* Backyard */
+#backyard { background-image: url('backyard.jpg'); color: #fff; text-align: center; }
+
+/* Slideshow */
+
+#home {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+  animation: changeBg 20s infinite; /* slideshow */
+}
+
+/* Keyframes for slideshow */
+@keyframes changeBg {
+  25%   { background-image: url('background.jpg'); }
+  25%  { background-image: url('Bedroom.jpg'); }
+  50%  { background-image: url('dining.jpg'); }
+  75%  { background-image: url('kitchen.jpg'); }
+  100% { background-image: url('backyard.jpg'); }
+}
+
+/* Responsive Media Queries */
+@media (max-width: 992px) {
+  .content h1 { font-size: 50px; }
+  .content p { font-size: 18px; }
+  button { width: 160px; font-size: 14px; }
+}
+@media (max-width: 768px) {
+  .navbar ul li { display: block; margin: 15px 0; }
+  .navbar ul { text-align: center; }
+  .content h1 { font-size: 35px; }
+  .content p { font-size: 16px; }
+}
+@media (max-width: 480px) {
+  .content h1 { font-size: 28px; }
+  .content p { font-size: 14px; }
+  button { width: 130px; font-size: 12px; }
+  .logo { width: 80px; }
+}
+/* Hide menu toggle on big screens */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .navbar ul {
+    display: none; /* by default hide */
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+  }
+  .navbar ul.show {
+    display: flex; /* show when toggle clicked */
+  }
+  .navbar ul li {
+    margin: 15px 0;
+  }
+  .menu-toggle {
+    display: block; /* show hamburger on mobile */
+  }
+}

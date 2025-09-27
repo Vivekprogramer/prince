@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To make a website - Prince Kumar</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  
+</head>
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
+
+<body>
+  <!-- Home Section -->
+  <div class="banner" id="home">
+    <div class="navbar">
+  <img src="OIP (1).jpeg" class="logo" alt="Logo">
+
+  <!-- Hamburger Button -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul id="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#bedroom">Bedroom</a></li>
+    <li><a href="#dining">Dining</a></li>
+    <li><a href="#kitchen">Kitchen</a></li>
+    <li><a href="#backyard">Backyard</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+
+    <div class="content">
+      <h1>DESIGN YOUR HOUSE</h1>
+      <br>
+      <p>Welcome To The Royal Interior In My Website</p>
+      <div>
+        <button><span></span>WATCH MORE</button>
+        <button><span></span>SUBSCRIBE</button>
+      </div>
+    </div>
+  </div>
+
+  
+<!-- Website Info + Contact Section -->
+<div class="contact-info" id="contact">
+  <h2><i class="fa-solid fa-bell"></i> About Us</h2>
+  <p>
+    We provide luxury and modern interior design solutions for your dream home.
+  </p>
+  <p>
+    <strong><i class="fa-solid fa-envelope"></i> Email:</strong> info@royalinterior.com 
+    </p>
+    <p></p>
+    <strong><i class="fa-solid fa-phone"></i> Phone:</strong> +91 81024 37004
+    </p>
+  </p>
+  <p>
+    <strong><i class="fa-solid fa-location-dot"></i> Address:</strong> 123 Royal Street, Patna, Bihar, India
+  </p>
+  <div class="icons">
+   <i class="fa-brands fa-facebook-f"></i>
+    <i class="fa-brands fa-linkedin-in"></i> 
+    <i class="fa-brands fa-instagram"></i> 
+    <i class="fa-brands fa-twitter"></i> 
+  </div>
+
+</div>
+
+
+
+  <!-- slide 1 -->
+  <div class="banner bedroom-banner" id="bedroom">
+    <div class="content">
+      <h2>BEDROOM DESIGN</h2>
+      <p>Explore our luxury bedroom interiors.</p>
+    </div>
+  </div>
+
+  <!-- slide 2 -->
+  <div class="banner dining-banner" id="dining">
+    <div class="content">
+      <h2>DINING DESIGN</h2>
+      <p>Modern and royal dining inspirations.</p>
+    </div>
+  </div>
+
+  <!-- slide 3 -->
+  <div class="banner kitchen-banner" id="kitchen">
+    <div class="content">
+      <h2>KITCHEN DESIGN</h2>
+      <p>Stylish kitchens for your dream home.</p>
+    </div>
+  </div>
+
+  <!-- slide 4 -->
+  <div class="banner backyard-banner" id="backyard">
+    <div class="content">
+      <h2>BACKYARD DESIGN</h2>
+      <p>Beautiful outdoor spaces to relax.</p>
+    </div>
+  </div>
+  <!-- slide 5 -->
+   <div class="content">
+    <h2>contact</h2>
+   </div>
+</body>
+</html>
